@@ -2,7 +2,10 @@
 // --------------------------//
 // області видимості
 // --------------------------//
-// --------------------------//
+// -----------------
+// ---------//
+
+
 
 // const a = 5;
 
@@ -11,7 +14,42 @@
 //   console.log("Block", b);
 // }
 
-// console.log("Global", b);
+// console.log("Global", a);
+ 
+// let a = 10;
+
+// do{
+//     console.log("a",a);
+//     a++;
+// }
+// while(a < 21)
+
+// let  a = 10;
+
+
+// let a = 10;
+
+
+
+
+// while (a < 20) {
+    // a++;
+    // console.log("a", a);
+// }
+
+// while ( a < 30) {
+//      a++;
+//   console.log("a", a);
+// }
+
+// let a = 3; 
+
+// while (a ) {
+//     console.log("a", a);
+//     a--;
+
+// }
+
 
 // --------------------------//
 // --------------------------//
@@ -39,6 +77,31 @@
 //   a++;
 // } while (a < 5);
 
+
+// let a = 1;
+
+// do {
+//     console.log(a); 
+//     a++;
+// }
+
+// while(a < 10)
+
+// let a = 0;
+
+// for (a ; a < 5 ; a++){
+//     console.log(a)
+// }
+
+
+
+// for (let i = 0; i < 5; i++) {
+//     console.lpg( `цифра ${i}!` );
+//   }
+
+
+
+
 //for
 
 // let a = 0;
@@ -59,12 +122,22 @@
 //   summ += value;
 // }
 
+
+// let q = 1;
+
+// while (true) {
+//     let num = +prompt("Введти цифру");
+//     if (!num) break
+
+//     q +=num
+    
+// }
+
 // console.log("Summ", summ);
 
-// for (let i = 0; i < 10; i++) {
-//   if (i % 2 === 0) continue;
-//   console.log(i);
-// }
+
+
+
 
 // --------------------------//
 // --------------------------//
@@ -72,25 +145,24 @@
 // --------------------------//
 // --------------------------//
 
+
 // let arr = ["Apple", "Orange", "Plum"];
 
 // arr[2] = "Lemon";
 
 // arr[3] = "Cherry";
 
-// console.log(arr);
+
+
+
 
 // arr.push("Tomat");
 
-// console.log(arr);
-
 // arr.pop();
 
-// console.log(arr);
 
 // arr.shift();
 
-// console.log(arr);
 
 // arr.unshift("Tomat");
 
@@ -113,13 +185,20 @@
 //   [4, 5, 6],
 //   [7, 8, 9],
 // ];
-// console.log(matrix[1][2]);
+// console.log(matrix);
 
 // --------------------------//
 // --------------------------//
 // методи присвоєння
 // --------------------------//
 // --------------------------//
+
+
+// let a =10 ;
+// let b = a ;
+ 
+// console.log(a)
+
 
 // let a = 5;
 // let b = a;
@@ -144,15 +223,20 @@
 
 // let arr = ["a", "b", "c", "d", "f"];
 
-// arr.splice(2, 2);
+// arr.splice(3,2);
 
 // console.log(arr);
 
-// console.log(arr.slice(1, 3));
+// console.log(arr.slice(0,100));
 
-// let a = [1, 2, 3];
+// let a = [1, 2, 3,];
+// let b = [4, 5, 6];
+// let c = [7, 8, 9];
 
-// console.log(arr.concat(a, "test"));
+
+// console.log(a + b)/
+
+// console.log(a.concat(b,c));
 
 // console.log(arr.indexOf("c", 1));
 
@@ -166,6 +250,12 @@
 //   { id: 2, name: "Cherry" },
 //   { id: 3, name: "Orange" },
 // ];
+
+//  console.log(fruts.find((item) => item.id === 2));
+
+
+
+
 
 // console.log(fruts.find((item) => item.id === 1));
 
@@ -201,3 +291,4 @@
 
 // let summ = arr.reduce((sum, item) => sum + item) / arr.length;
 // console.log(summ);
+
